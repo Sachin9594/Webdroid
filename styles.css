@@ -554,7 +554,8 @@ body {
     
     .nav-menu.active {
         display: flex;
-        max-height: 400px;
+        max-height: calc(100vh - 60px);
+        overflow-y: auto;
     }
     
     .nav-menu li {
